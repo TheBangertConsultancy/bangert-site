@@ -1,17 +1,41 @@
 [
   {
-    "title": "Marriott’s Newest Luxury Brands Are Built to Stay Small",
-    "summary": "Marriott has more than 300 luxury hotels in its pipeline. Its newest luxury brands, though, are being capped at a few dozen hotels or fewer, because scarcity is part of what they sell.",
-    "url": "https://skift.com/2026/12/02/marriotts-newest-luxury-brands-are-built-to-stay-small/",
-    "source": "Skift",
+    "title": "Western Romania: Parâng resort to have 4.3 km mountain bike trail after EUR 1 mln investment",
+    "summary": "The Parâng tourist resort in Hunedoara County, known for its ski slopes, will have a 4.3-kilometer-long mountain bike trail with facilities designed for both beginners and experienced cyclists after an investment...",
+    "url": "https://www.romania-insider.com/western-romania-parang-resort-43-km-mountain-bike",
+    "source": "Romania Insider",
     "category": "Romania",
-    "date": "December 02, 2026"
+    "date": "December 04, 2026"
   },
   {
-    "title": "Greece’s Colossal Tourism Tax Windfall Puts Revenue Distribution Under Intense Scrutiny",
-    "summary": "Tourism tax cash and the way it is spent in Greece are coming under review. Greece is set to amass a huge tourism tax income of some €2.5bn from both hotel and cruise taxes between 2024 and 2027. Alongside this there...",
-    "url": "https://www.travelandtourworld.com/news/article/greeces-colossal-tourism-tax-windfall-puts-revenue-distribution-under-intense-scrutiny/",
+    "title": "Slovenia strengthens its visibility in AI-driven travel searches",
+    "summary": "Slovenia is strengthening its digital tourism strategy as new research reveals its visibility in ChatGPT and Gemini across 18 markets and 13 languages. The article Slovenia strengthens its visibility in AI-driven...",
+    "url": "https://www.traveldailynews.com/meetings-events/slovenia-ai-tourism/",
+    "source": "Travel Daily News",
+    "category": "European Tourism",
+    "date": "December 04, 2026"
+  },
+  {
+    "title": "Japan Showcases Awaji Island as a Cultural Tourism Alternative to Osaka and Kyoto",
+    "summary": "Japan's Awaji Island is attracting fresh attention as a cultural and international tourism destination, offering travellers an alternative to the country's busiest metropolitan attractions. Located in Hyogo...",
+    "url": "https://www.travelandtourworld.com/news/article/japan-showcases-awaji-island-as-a-cultural-tourism-alternative-to-osaka-and-kyoto/",
     "source": "Travel & Tour World",
+    "category": "Global Travel",
+    "date": "December 04, 2026"
+  },
+  {
+    "title": "A Season to Gather: festive brunches, family moments and four distinctive New Year's Eve celebrations at JW Marriott Bucharest Grand Hotel",
+    "summary": "December in Bucharest has its own rhythm. The city lights up, calendars fill, and the question of where to bring together the people who matter most becomes the defining one of the month. This year, JW Marriott...",
+    "url": "https://www.romania-insider.com/season-gather-festive-brunches-family-moments-four-distinctive",
+    "source": "Romania Insider",
+    "category": "Romania",
+    "date": "December 04, 2026"
+  },
+  {
+    "title": "Seychelles Strengthens Conservation Links with The Living Rainforest in the UK",
+    "summary": "Seychelles Tourism Board Marketing Manager for UK, Ms Karen Confait, together with Tourism Ambassador, Mrs Georgia Dunlop, recently visited The Living Rainforest in Berkshire, UK, to meet with its CEO, Karl Hansen,...",
+    "url": "https://eturbonews.com/seychelles-strengthens-conservation-links-with-the-living-rainforest-in-the-uk/",
+    "source": "eTurboNews",
     "category": "European Tourism",
     "date": "December 04, 2026"
   },
@@ -24,10 +48,10 @@
     "date": "December 02, 2026"
   },
   {
-    "title": "Housing prices in Romania continue to rise in November as demand shifts to new homes",
-    "summary": "Prices in Romania's real estate market continued to rise toward the end of 2026 despite few transactions, driven by pricier new homes currently for sale, according to imobiliare.ro data As 2026 draws to a close,...",
-    "url": "https://www.romania-insider.com/romanian-housing-prices-continue-rise-november-demand-shifts",
-    "source": "Romania Insider",
+    "title": "Air France-KLM announces Aravel Group identity ahead of 2027 shareholder vote",
+    "summary": "Air France-KLM has unveiled the Aravel Group identity, retaining its airline brands while preparing for SAS integration and a proposed legal name change in 2027. The article Air France-KLM announces Aravel Group...",
+    "url": "https://www.traveldailynews.com/aviation/aravel-group-rebrand/",
+    "source": "Travel Daily News",
     "category": "Romania",
     "date": "December 04, 2026"
   },
@@ -40,35 +64,11 @@
     "date": "December 02, 2026"
   },
   {
-    "title": "Busan Shatters Tourism Records With 4.44 Million Foreign Visitors",
-    "summary": "A historic milestone has been achieved by Busan in the international tourism sector, with more than 4.44 million foreign visitors welcomed during the first 10 months of the year. A remarkable increase of 47.1 percent...",
-    "url": "https://www.travelandtourworld.com/news/article/busan-shatters-tourism-records-with-4-44-million-foreign-visitors/",
-    "source": "Travel & Tour World",
-    "category": "Global Travel",
-    "date": "December 04, 2026"
-  },
-  {
-    "title": "Strabag completes acquisition of Iași-based construction company Daroconstruct",
-    "summary": "Strabag announced that it completed the acquisition of 100% of Daroconstruct, a construction company based in Iași, expanding its presence in northeastern Romania. The group announced the closing on Friday, December...",
-    "url": "https://www.romania-insider.com/strabag-completes-acquisition-iasi-based-construction-company",
-    "source": "Romania Insider",
-    "category": "Romania",
-    "date": "December 04, 2026"
-  },
-  {
-    "title": "Glenn Mandziuk Honored in Malta: Can His Leadership Transform Global Hospitality?",
-    "summary": "An international tourism award presented in Malta offers an opportunity to examine one of the less publicly visible but increasingly important players in the global travel and tourism industry: Canadian hospitality...",
-    "url": "https://eturbonews.com/mediterranean-tourism-award-sustainable-hospitality-glenn-mandziuk/",
+    "title": "Tourism Fiji’s Expensive Hunt for Free Publicity: When Paradise Comes With an Invoice",
+    "summary": "Tourism Fiji’s multimillion-dollar marketing tender has exposed an uncomfortable reality in international tourism promotion. Australian agencies reportedly spent thousands of dollars flying to Fiji to compete for...",
+    "url": "https://eturbonews.com/tourism-fiji-pr-agencies-free-publicity-travel-media/",
     "source": "eTurboNews",
-    "category": "European Tourism",
-    "date": "November 30, 2026"
-  },
-  {
-    "title": "Saudi Arabia Targets Regional Tourism Growth Through Hotel Investment and Staff Training",
-    "summary": "Saudi Arabia, the United Arab Emirates, Oman, Qatar and Bahrain are entering an important phase of tourism development as hotel investment, hospitality training and national employment policies reshape the Gulf...",
-    "url": "https://www.travelandtourworld.com/news/article/saudi-arabia-targets-regional-tourism-growth-through-hotel-investment-and-staff-training/",
-    "source": "Travel & Tour World",
     "category": "Global Travel",
-    "date": "December 04, 2026"
+    "date": "December 01, 2026"
   }
 ]
